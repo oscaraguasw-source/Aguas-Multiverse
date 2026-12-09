@@ -1191,7 +1191,7 @@ function mostrarRecursoMestre(recurso) {
 
             <p><strong>Fantasma:</strong> não pode atacar nen ser atacado  não tem abilidade nen atributo pode atravessar paredes e ficar invisível.</p>
 
-            <p><strong>Robo:</strong> +2 força, inteligência, velocidade, perfeição e destreza +10 equilíbrio, precisão, sabedoria, furtividade, agilidade, acrobacia, investigação, pilotagem, mira, atletismo, arrombamento, medicina, criação, vigor e tecnologia atributo ments pode se conectar com toda tecnologia da cidade e saber do que quiser.</p>
+            <p><strong>Robo:</strong> +2 força, inteligência, velocidade, perfeição e destreza +10 equilíbrio, precisão, sabedoria, furtividade, agilidade, acrobacia, investigação, pilotagem, mira, atletismo, arrombamento, medicina, criação, vigor e tecnologia Atributo <strong>Ments</strong>: pode se conectar com toda tecnologia da cidade e saber do que quiser.</p>.</p>
 
         `;
 
@@ -1422,13 +1422,7 @@ const criaturas = [
         vida: "50",
         resistencia: "80",
         poderes: "Socos - 20 dano e energia de todos os elementos"
-    },
-    {
-        nome: "Queruin Blanc",
-        vida: "100",
-        resistencia: "80",
-        poderes: "Socos - 20 dano e regeneração - 2d20"
-    },
+    },
     {
         nome: "Ravi Yume",
         vida: "50",
