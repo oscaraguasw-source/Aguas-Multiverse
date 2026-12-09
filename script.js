@@ -1178,13 +1178,20 @@ function mostrarRecursoMestre(recurso) {
 
             <h4>Classes Avançadas</h4>
 
-            <p><strong>Demônio:</strong> +2 Força e Vontade; +10 Furtividade, Intimidação e Arrombamento. Atributo <strong>Pacto</strong>: pode negociar com o inimigo e ter a alma dele.</p>
+            <p><strong>Demônio:</strong> +2 Força e Vontade; +10 Furtividade, Intimidação e Arrombamento. Atributo <strong>Pacto</strong>: pode negociar com o inimigo e ter a alma dele.</p>  
 
             <p><strong>Anjo:</strong> +2 Força e Velocidade; +10 Agilidade, Diplomacia e Medicina. Atributo <strong>Voo</strong>: pode voar.</p>
 
             <p><strong>Vampiro:</strong> +1 Força, Inteligência e Velocidade; +5 Furtividade, Agilidade, Acrobacia, Atletismo, Medicina e Vigor. Atributo <strong>Mordida</strong>: pode fazer o inimigo te obedecer.</p>
 
             <p><strong>Sombra:</strong> +3 Força, Velocidade, Vontade e Percepção; +15 Precisão, Furtividade, Agilidade, Acrobacia, Intimidação, Mira, Atletismo, Arrombamento, Vigor e Conhecimento Mágico. Atributo <strong>Sombra</strong>: pode virar uma sombra.</p>
+
+
+            <p><strong>Criatura Mistica:</strong> dependendo de como for o mestre muda pode ser qualquer criatura .</p>
+
+            <p><strong>Fantasma:</strong> não pode atacar nen ser atacado  não tem abilidade nen atributo pode atravessar paredes e ficar invisível.</p>
+
+            <p><strong>Robo:</strong> +2 força, inteligência, velocidade, perfeição e destreza +10 equilíbrio, precisão, sabedoria, furtividade, agilidade, acrobacia, investigação, pilotagem, mira, atletismo, arrombamento, medicina, criação, vigor e tecnologia atributo ments pode se conectar com toda tecnologia da cidade e saber do que quiser.</p>
 
         `;
 
