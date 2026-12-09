@@ -1249,6 +1249,10 @@ if (recurso === "livros") {
                 Livro Azul
             </button>
 
+            <button onclick="abrirLivroMestre('roxo')">
+                Livro Roxo
+            </button>
+
         </div>
 
     `;
@@ -1275,6 +1279,10 @@ function abrirLivroMestre(livro) {
 
     if (livro === "azul") {
         window.open("livro azul.pdf", "_blank");
+    }
+
+    if (livro === "roxo") {
+        window.open("livro roxo.pdf", "_blank");
     }
 
 }
