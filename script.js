@@ -103,59 +103,7 @@ const personagens = {
         lore: `Ashlyn uma garotinha que adora seu irmão mais velho que sempre andao juntos, e um dia enquanto eles iao pra um asilo de idosos fazer uma ação social com o esquadrão aguias da paz eles vão explorar ver como é o asilo e um senhor bem magro que dava pra ver os ossos do corpo se levanta de uma messa com mais três pessoas bem diferentes e um deles chama seu irmão e o que se levantou te pede ajuda pra levá-lo até o banheiro, e antes dele entra ele te entregar uma máscara de guaxinin e fala que "enquanto você usala nenhum mal chegará até você" e Ashlyn escuta seu irmão te chamando e você vê ele com uma máscara parecendo um troco de árvore fala "vamos tá na ora de ir e olha oque eles me darão" e Ashlyn virá e o senhor não está mais lá e a porta do banheiro está aperta com um cheiro podre e ela coloca a máscara e sai de lá com seu irmão`
 
     },
-
-
-    Jade: {
-
-        nome: "jade blanc",
-        idade: "17",
-        peso: "60kg",
-        altura: "1.80",
-        classe: "anjo",
-        afiliacao: "X",
-        magia: "magia",
-        devocao: "Deus",
-        mortos: "X",
-
-        atributos: {
-            Força: 4,
-            Inteligência: 1,
-            Velocidade: 6,
-            Vontade: 4,
-            Percepção: 1,
-            Destreza: 3
-        },
-
-        pericias: {
-            Sorte: 6,
-            Equilíbrio: 3,
-            Precisão: 8,
-            Sabedoria: 2,
-            Voo: 11,
-            Furtividade: 10,
-            Agilidade: 11,
-            Acrobacia: 5,
-            Investigação: 5,
-            Persuasão: 9,
-            Intimidação: 6,
-            Diplomacia: 12,
-            Pilotagem: 1,
-            Mira: 9,
-            Atletismo: 3,
-            Arrombamento: 8,
-            Medicina: 16,
-            Criação: 9,
-            Carisma: 2,
-            Vigor: 8,
-            Tecnologia: 2,
-            "Conhecimento mágico": 6
-        },
-
-        lore: `nascida no céu entre todos os anjos de Deus até que eu dia ela foi mandada pros cinco reinos junto de queruin blanc o seu pai pra ela descobrir como é ser como um humano e ajudar quem precisar`
-
-    },
-
-
+
     Pedrinho: {
 
         nome: "Pedrinho do gral",
@@ -1187,11 +1135,11 @@ function mostrarRecursoMestre(recurso) {
             <p><strong>Sombra:</strong> +3 Força, Velocidade, Vontade e Percepção; +15 Precisão, Furtividade, Agilidade, Acrobacia, Intimidação, Mira, Atletismo, Arrombamento, Vigor e Conhecimento Mágico. Atributo <strong>Sombra</strong>: pode virar uma sombra.</p>
 
 
-            <p><strong>Criatura Mistica:</strong> dependendo de como for o mestre muda pode ser qualquer criatura .</p>
+            <p><strong>Criatura Mistica:</strong> dependendo de como for o mestre muda pode ser qualquer criatura.</p>
 
             <p><strong>Fantasma:</strong> não pode atacar nen ser atacado  não tem abilidade nen atributo pode atravessar paredes e ficar invisível.</p>
 
-            <p><strong>Robo:</strong> +2 força, inteligência, velocidade, perfeição e destreza +10 equilíbrio, precisão, sabedoria, furtividade, agilidade, acrobacia, investigação, pilotagem, mira, atletismo, arrombamento, medicina, criação, vigor e tecnologia Atributo <strong>Ments</strong>: pode se conectar com toda tecnologia da cidade e saber do que quiser.</p>.</p>
+            <p><strong>Robo:</strong> +2 força, inteligência, velocidade, perfeição e destreza +10 equilíbrio, precisão, sabedoria, furtividade, agilidade, acrobacia, investigação, pilotagem, mira, atletismo, arrombamento, medicina, criação, vigor e tecnologia Atributo <strong>Ments</strong>: pode se conectar com toda tecnologia da cidade e saber do que quiser.</p>
 
         `;
 
