@@ -100,7 +100,7 @@ const personagens = {
             "Conhecimento mágico": 20
         },
 
-        lore: `Ashlyn uma garotinha que adora seu irmão mais velho que sempre andao juntos, e um dia enquanto eles iao pra um asilo de idosos fazer uma ação social com o esquadrão aguias da paz eles vão explorar ver como é o asilo e um senhor bem magro que dava pra ver os ossos do corpo se levanta de uma messa com mais três pessoas bem diferentes e um deles chama seu irmão e o que se levantou te pede ajuda pra levá-lo até o banheiro, e antes dele entra ele te entregar uma máscara de guaxinin e fala que "enquanto você usala nenhum mal chegará até você" e Ashlyn escuta seu irmão te chamando e você vê ele com uma máscara parecendo um troco de árvore fala "vamos tá na ora de ir e olha oque eles me darão" e Ashlyn virá e o senhor não está mais lá e a porta do banheiro está aperta com um cheiro podre e ela coloca a máscara e sai de lá com seu irmão`
+        lore: `uma garotinha que adora seu irmão mais velho que sempre andao juntos, e um dia enquanto eles iao pra um asilo de idosos fazer uma ação social com o esquadrão aguias da paz eles vão explorar ver como é o asilo e um senhor bem magro que dava pra ver os ossos do corpo se levanta de uma messa com mais três pessoas bem diferentes e um deles chama seu irmão e o que se levantou te pede ajuda pra levá-lo até o banheiro, e antes dele entra ele te entregar uma máscara de guaxinin e fala que "enquanto você usala nenhum mal chegará até você" e Ashlyn escuta seu irmão te chamando e você vê ele com uma máscara parecendo um troco de árvore fala "vamos tá na ora de ir e olha oque eles me darão" e Ashlyn virá e o senhor não está mais lá e a porta do banheiro está aperta com um cheiro podre e ela coloca a máscara e sai de lá com seu irmão`
 
     },
 
@@ -199,7 +199,7 @@ const personagens = {
             "Conhecimento mágico": 1
         },
 
-        lore: `nascido com uma vontade ser o melhor estilista e assim foi indo semdo cada vez mais conhecido e entrou pro prédio da ments tendo um apartamento e uma sala pra ele fazer as coisas dele mais isso semdo algo bem rápido por ser jovem logo muda quando ele entra pro moto clube abutres testemunhando seu iniciamento uma pessoa que tinha mexido com um dos abutres estava cortado pela metade e ele tinha que fatiar o resto do corpo e fazer um churras e assim foi indo as fezes ele mata quen mexe com os irmãos dele`
+        lore: `nascido com uma vontade ser o melhor estilista e assim foi indo semdo cada vez mais conhecido e entrou pro prédio da ments tendo um apartamento e uma sala pra ele fazer as coisas dele mais isso semdo algo bem rápido por ser jovem logo muda quando ele entra pro moto clube abutres testemunhando seu iniciamento uma pessoa que tinha mexido com um dos abutres estava cortado pela metade e ele tinha que fatiar o resto do corpo e fazer um churras e assim foi indo as vezes ele mata quen mexe com os irmãos dele`
 
     },
 
@@ -250,7 +250,7 @@ const personagens = {
             "Conhecimento mágico": 7
         },
 
-        lore: `Uma garota que virou dos abutres e foi até o bairo podre de moneycit pra pegar uma pessoa que tinha mexido com um irmão e ela entra dentro da mansão abandonado que tem no bairo podre e quando ela pisa lá dentro um clarão tudo muda e ela tá ditada na sede dos abutres e ela virou uma Vampira e fica mais forte ela não lembra como virou um vanpiro mais adorou ser um Vampiro`
+        lore: `Uma garota que virou dos abutres e foi até o bairo podre de moneycit pra pegar uma pessoa que tinha mexido com um irmão e ela entra dentro da mansão abandonado que tem no bairo podre e quando ela pisa lá dentro um clarão e tudo muda e ela tá deitada na sede dos abutres e ela virou uma Vampira e fica mais forte ela não lembra como virou um Vampira mais adorou ser um Vampiro `
 
     },
 
