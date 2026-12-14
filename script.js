@@ -1578,7 +1578,7 @@ function mostrarDetalhesCriatura(criatura) {
 function abrirLivro(livro) {
 
     if (livro === "sistema") {
-       window.open("sistema1.pdf.pdf", "_blank");
+       window.open("sistema1.pdf", "_blank");
     }
 
     if (livro === "demonios") {
