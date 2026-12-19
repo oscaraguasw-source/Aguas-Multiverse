@@ -6,11 +6,11 @@ document.querySelectorAll('[data-action="home"]').forEach(b=>b.addEventListener(
 function showMessage(el,text,isError=true){el.textContent=text;el.style.color=isError?"#ffaaaa":"#a7f4c2";}
 let activeTimer=null, challengeStep=0, blueStart=0, blueInterval=null;
 const mainPages = [
- ["sistema1","Sistema 1","Bem vindo ao sistema 1","No sistema 1 sao as sessoes que jogamos essa ea area principal que usa de inicio pra tudo chamamos de o inicio de tudo por isso eo sistema 1"],
- ["sistema2","Sistema 2","Bem vindo ao sistema 2","No sistema 2 ele e a historia que acontece como seria no sistema 1 so que com mais coisas e e tudo decidido pelo mestre ate ter one shots pro sistema 2 mais a maioria e so historia"],
- ["sistema3","Sistema 3","Bem vindo ao sistema 3","No sistema 3 todas as ideias que foram adaptadas pra ser jogável o sistema 1 nao serao levadas en conta o sistema 3 nao tem um livro de regras ate porque as regras nen faria sentido existir mais terao as classificações da q.b e terao one shots pra jogar"],
- ["tarot","Sistema de tarot","Bem vindo ao sistema de tarot","No sistema de tarot nao tem muito coisa vamos pra textes antes de tentar jogar"],
- ["mestre","Sistema do mestre","Bem vindo ao sistema de mestre","No sistema de mestre so sao dados uma historia criada na hora e o mestre decide oque acontece junto dos dados"]
+ ["sistema1","Sistema 1","Bem vindo ao sistema 1","O sistema 1 e comando pela azul dos ventos que é a equipe que faz tudo acontecer e comandam os servidores que são: As cronicas de poder que é a campanha principal do Águas Multiverse, O servidor de one shots que são coisas que acontece fora da campanha principal, Sonhos que estão em desenvolvimento ainda"],
+ ["sistema2","Sistema 2","Bem vindo ao sistema 2","em desenvolvimento: em breve textes"],
+ ["sistema3","Sistema 3","Bem vindo ao sistema 3","em desenvolvimento"],
+ ["tarot","Sistema de tarot","Bem vindo ao sistema de tarot","em desenvolvimento"],
+ ["mestre","Sistema do mestre","Bem vindo ao sistema de mestre","em desenvolvimento"]
 ];
 function renderMain(key){const item=mainPages.find(x=>x[0]===key)||mainPages[0];$("mainContent").innerHTML=`<h2>${item[2]}</h2><p>${item[3]}</p>`;document.querySelectorAll("#mainTabs button").forEach(b=>b.classList.toggle("active",b.dataset.page===item[0]));}
 $("mainTabs").innerHTML=mainPages.map(x=>`<button data-page="${x[0]}">${x[1]}</button>`).join("");
