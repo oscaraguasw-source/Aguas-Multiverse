@@ -412,3 +412,223 @@ h1 {
     font-size: 18px;
     margin-top: 6px;
 }
+
+/* ========================================
+   RESPONSIVIDADE PARA CELULAR
+   ÁGUAS MULTIVERSE
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* PÁGINA PRINCIPAL */
+
+    body {
+        justify-content: flex-start;
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .sistemas {
+        width: 100%;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .sistemas button {
+        height: 110px;
+        font-size: 17px;
+        border-radius: 12px;
+    }
+
+
+    /* MENU LATERAL */
+
+    .menu {
+        position: relative;
+        top: auto;
+        left: auto;
+
+        width: 100%;
+        height: auto;
+
+        padding: 15px;
+
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        gap: 8px;
+
+        border-radius: 12px;
+        margin-bottom: 20px;
+    }
+
+    .menu h2 {
+        width: 100%;
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .menu button {
+        flex: 1 1 calc(50% - 8px);
+        padding: 12px 8px;
+        font-size: 13px;
+        text-align: center;
+    }
+
+
+    /* CONTEÚDO */
+
+    .conteudo {
+        margin-left: 0;
+        width: 100%;
+        min-height: auto;
+        padding: 15px 0;
+    }
+
+    .pagina h1 {
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .pagina p {
+        font-size: 16px;
+    }
+
+
+    /* LIVROS */
+
+    .livros {
+        gap: 12px;
+        margin-top: 25px;
+    }
+
+    .livros button {
+        width: 100%;
+        min-height: 110px;
+        font-size: 16px;
+    }
+
+
+    /* SENHAS */
+
+    .senha-box {
+        width: 100%;
+        padding: 20px;
+    }
+
+
+    /* FICHA */
+
+    .ficha {
+        width: 100%;
+        padding: 18px;
+    }
+
+    .ficha h2 {
+        font-size: 27px;
+    }
+
+    .ficha h3 {
+        font-size: 21px;
+    }
+
+    .dados-personagem {
+        grid-template-columns: 1fr;
+    }
+
+    .tabela-container {
+        overflow-x: auto;
+    }
+
+    .tabela-ficha {
+        min-width: 500px;
+    }
+
+
+    /* SESSÕES / BANNERS */
+
+    .sessoes-lista {
+        display: flex;
+
+        flex-direction: column;
+
+        width: 100%;
+        max-width: 100%;
+
+        overflow-x: visible;
+
+        gap: 18px;
+        margin-top: 20px;
+        padding-bottom: 10px;
+    }
+
+    .sessao {
+        width: 100%;
+        min-width: 0;
+
+        padding: 12px;
+
+        border-radius: 12px;
+    }
+
+    .sessao img {
+        width: 100%;
+        height: auto;
+
+        max-height: none;
+
+        object-fit: contain;
+
+        border-radius: 8px;
+    }
+
+    .sessao h2 {
+        font-size: 22px;
+    }
+
+    .sessao p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+
+    /* BOTÕES DA FICHA */
+
+    .botao-bld,
+    .botao-voltar-ficha {
+        width: 100%;
+        padding: 12px;
+        font-size: 15px;
+    }
+
+}
+
+
+/* ========================================
+   CELULARES PEQUENOS
+======================================== */
+
+@media screen and (max-width: 400px) {
+
+    .sistemas {
+        grid-template-columns: 1fr;
+    }
+
+    .sistemas button {
+        height: 90px;
+    }
+
+    .menu button {
+        flex: 1 1 100%;
+    }
+
+    .ficha {
+        padding: 12px;
+    }
+
+}
