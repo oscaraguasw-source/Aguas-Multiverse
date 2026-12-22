@@ -45,3 +45,50 @@ tr:nth-child(even){background:#0a2142}
   line-height: 1.7;
   overflow-wrap: anywhere;
 }
+/* SISTEMA DE DADOS */
+
+.dice-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.dice-grid button {
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 16px;
+  background: var(--panel2);
+  border: 1px solid var(--accent);
+}
+
+.dice-grid button:hover:not(:disabled) {
+  background: #16447d;
+  box-shadow: 0 0 12px #76b6ff44;
+}
+
+.dice-result {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 20px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.dice-result strong {
+  color: var(--accent);
+  font-size: 1.5rem;
+}
+
+.dice-result p {
+  margin: 0;
+}
+
+@media(max-width: 600px) {
+  .dice-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
