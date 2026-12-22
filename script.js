@@ -748,7 +748,7 @@ const personagem = personagens[chaveEncontrada];
 
     let botaoBrady = "";
 
-    if (senha === "Brady") {
+if (chaveEncontrada === "Brady") {
 
         botaoBrady = `
             <button class="botao-bld" onclick="abrirBLD()">
