@@ -196,17 +196,19 @@ else if (pass === "1d100") {
  else showMessage($("loginMessage"),"Senha incorreta.");
 });
 // SISTEMA DE DADOS
-const diceTypes = [100, 20, 12, 10, 8, 6, 4, "%"];
+const diceTypes = [100, 58, 36, 30, 22, 20, 12, 10, 8, 6, 4, "%"];
 
 const diceButtons = document.getElementById("diceButtons");
 const diceResult = document.getElementById("diceResult");
 
 if (diceButtons && diceResult) {
+
   diceButtons.innerHTML = diceTypes.map(die =>
     `<button data-die="${die}">${die === "%" ? "d%" : "d" + die}</button>`
   ).join("");
 
   diceButtons.addEventListener("click", event => {
+
     const button = event.target.closest("button[data-die]");
     if (!button) return;
 
@@ -214,18 +216,78 @@ if (diceButtons && diceResult) {
     let result;
 
     if (die === "%") {
+
       result = (Math.floor(Math.random() * 10) + 1) * 10;
+
+    } else if (die === "58") {
+
+      const numbers = [];
+
+      for (let i = 0; i < 3; i++) {
+        numbers.push(Math.floor(Math.random() * 58) + 1);
+      }
+
+      result = numbers;
+
     } else {
+
       result = Math.floor(Math.random() * Number(die)) + 1;
+
     }
 
-    diceResult.innerHTML = `<h2>Resultado: ${result}</h2>`;
+    if (die === "58") {
+
+      diceResult.innerHTML = `
+        <h2>Resultado do d58</h2>
+        <p>1º número: ${result[0]}</p>
+        <p>2º número: ${result[1]}</p>
+        <p>3º número: ${result[2]}</p>
+      `;
+
+    } else {
+
+      diceResult.innerHTML = `<h2>Resultado: ${result}</h2>`;
+
+    }
+
   });
+
 }
 
 function openDice() {
   showSection("diceArea");
   diceResult.textContent = "Escolha um dado acima.";
 }
-document.addEventListener("click",e=>{const b=e.target.closest('[data-action="system1"],[data-action="system2"]');if(b){const name=b.dataset.action==="system1"?"Sistema 1":"Sistema 2";$("mainContent").innerHTML=`<h2>${name}</h2><p>Esta passagem libera o acesso narrativo ao ${name}. O arquivo do sistema pode ser conectado aqui.</p><button data-action="heaven-back">Voltar à passagem</button>`;showSection("mainArea");$("mainTabs").classList.add("hidden");}});
-document.addEventListener("click",e=>{if(e.target.closest('[data-action="heaven-back"]')){showSection("heavenArea");$("mainTabs").classList.remove("hidden");}});
+
+// PASSAGEM PARA SISTEMA 1 E SISTEMA 2
+document.addEventListener("click", e => {
+
+  const b = e.target.closest('[data-action="system1"],[data-action="system2"]');
+
+  if (b) {
+
+    const name = b.dataset.action === "system1" ? "Sistema 1" : "Sistema 2";
+
+    $("mainContent").innerHTML = `
+      <h2>${name}</h2>
+      <p>Esta passagem libera o acesso narrativo ao ${name}. O arquivo do sistema pode ser conectado aqui.</p>
+      <button data-action="heaven-back">Voltar à passagem</button>
+    `;
+
+    showSection("mainArea");
+    $("mainTabs").classList.add("hidden");
+
+  }
+
+});
+
+document.addEventListener("click", e => {
+
+  if (e.target.closest('[data-action="heaven-back"]')) {
+
+    showSection("heavenArea");
+    $("mainTabs").classList.remove("hidden");
+
+  }
+
+});
