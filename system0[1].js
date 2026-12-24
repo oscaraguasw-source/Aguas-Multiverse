@@ -6,21 +6,11 @@ document.querySelectorAll('[data-action="home"]').forEach(b=>b.addEventListener(
 function showMessage(el,text,isError=true){el.textContent=text;el.style.color=isError?"#ffaaaa":"#a7f4c2";}
 let activeTimer=null, challengeStep=0, blueStart=0, blueInterval=null;
 const mainPages = [
- ["sistema1","Sistema 1","Bem vindo ao sistema 1","O sistema 1 e comando pela azul dos ventos que é a equipe que faz tudo acontecer e comandam os servidores que são: As cronicas de poder que é a campanha principal do Águas Multiverse, O servidor de one shots que são coisas que acontece fora da campanha principal, Sonhos que estão em desenvolvimento ainda
-- Sistema Um, realidade primeira e basilar, Onde as diferenças se moldam à origem concebida; Um fundamento primordial, um princípio a se revelar, A base sobre a qual a existência será erigida.
-Pois aquilo que se altera em sua essência divergente, Retorna ao princípio, à estrutura inaugural; E sobre esse alicerce, o avanço se faz crescente, Enquanto a dificuldade se eleva em seu curso gradual."],
- ["sistema2","Sistema 2","Bem vindo ao sistema 2","em desenvolvimento: em breve textes
-- Sistema Dois, onde a realidade se bifurca, E cada alteração engendra um novo porvir; Mas nem toda ramificação à esperança conduz, Pois há destinos que à ruína podem sucumbir.
-E aquilo que em tudo se faz quase onipresente, Atravessa as mudanças, oculto em sua vastidão; Pode conduzir ao desfecho mais funesto e inclemente, Quando a realidade se desvia de sua concepção."],
- ["sistema3","Sistema 3","Bem vindo ao sistema 3","em desenvolvimento
-- Ergue-se o Sistema Três, de antiguidade soberana, Mistério insondável, potência sem igual; O mais antigo, cuja essência se mantém arcana, E cuja grandeza transcende o plano universal.
-Mas não é a força que lhe confere o melhor destino, Nem sua idade que lhe determina a decisão; Pois aquele que decide, em seu desígnio genuíno, É quem escolhe o que há de ser sua perfeição."],
- ["tarot","Sistema de tarot","Bem vindo ao sistema de tarot","em desenvolvimento
-- Nem mesmo aquele que escreve os mundos em sua criação, Detém o saber absoluto sobre aquilo que neles habita; Pois a pena que concebe não domina toda revelação, E a realidade, em seus mistérios, jamais se limita.
-O criador pode traçar os céus e os firmamentos, Pode estabelecer destinos e realidades sem par; Mas nem todos os segredos, nem todos os elementos, Serão por sua própria escrita possíveis de alcançar."],
- ["mestre","Sistema do mestre","Bem vindo ao sistema de mestre","em desenvolvimento
-- Sistema de Mestre, onde a existência se inclina Àquele que conhece os caminhos e os desígnios; Pois tudo ao seu redor se move e se determina, Segundo a vontade daquele que decide seus signos.
-Não é o acaso que governa sua realidade, Nem a força que determina sua direção; Mas aquele que compreende sua própria autoridade, E escolhe o que fazer, por sua deliberação."]
+ ["sistema1","Sistema 1","Bem vindo ao sistema 1","O sistema 1 e comando pela azul dos ventos que é a equipe que faz tudo acontecer e comandam os servidores que são: As cronicas de poder que é a campanha principal do Águas Multiverse, O servidor de one shots que são coisas que acontece fora da campanha principal, Sonhos que estão em desenvolvimento ainda."],
+ ["sistema2","Sistema 2","Bem vindo ao sistema 2","em desenvolvimento: em breve textes."],
+ ["sistema3","Sistema 3","Bem vindo ao sistema 3","em desenvolvimento."],
+ ["tarot","Sistema de tarot","Bem vindo ao sistema de tarot","em desenvolvimento."],
+ ["mestre","Sistema do mestre","Bem vindo ao sistema de mestre","em desenvolvimento."]
 ];
 function renderMain(key){const item=mainPages.find(x=>x[0]===key)||mainPages[0];$("mainContent").innerHTML=`<h2>${item[2]}</h2><p>${item[3]}</p>`;document.querySelectorAll("#mainTabs button").forEach(b=>b.classList.toggle("active",b.dataset.page===item[0]));}
 $("mainTabs").innerHTML=mainPages.map(x=>`<button data-page="${x[0]}">${x[1]}</button>`).join("");
