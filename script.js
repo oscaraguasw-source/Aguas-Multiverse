@@ -1511,6 +1511,42 @@ const criaturas = [
         vida: "800",
         resistencia: "250",
         poderes: "Canhão - 500 dano, lâmina - 150 dano e raio - 800 dano; só usa uma vez"
+    },
+    {
+        nome: "Pelznickel",
+        vida: "24",
+        resistencia: "36",
+        poderes: "garra - 16 dano, cura - 2d10"
+    },
+    {
+        nome: "Naitmer",
+        vida: "60",
+        resistencia: "40",
+        poderes: "garras - 35 de dano"
+    },
+    {
+        nome: "Mapinguari",
+        vida: "80",
+        resistencia: "60",
+        poderes: "Mordida - 55 de dano"
+    },
+    {
+        nome: "Maçone",
+        vida: "100",
+        resistencia: "80",
+        poderes: "Chamas - 65 de dano"
+    },
+    {
+        nome: "Abuhuku",
+        vida: "60",
+        resistencia: "80",
+        poderes: "perfuração - 100 de dano"
+    },
+    {
+        nome: "Chenno",
+        vida: "120",
+        resistencia: "180",
+        poderes: "Socos - 2d20 + 4d10"
     }
 ];
 
